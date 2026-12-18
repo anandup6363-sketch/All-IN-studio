@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI ALL-IN-ONE STUDIO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101322;color:white;font-family:Arial,sans-serif}
+header{padding:22px;text-align:center;background:#191f35}
+h1{color:#8b9cff;font-size:25px}
+main{max-width:650px;margin:auto;padding:18px}
+.panel{background:#1b223a;padding:18px;border-radius:16px;margin:15px 0}
+label{display:block;margin:14px 0 7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #424b69;border-radius:9px;background:#101629;color:white;font-size:16px}
+textarea{height:120px}
+button{width:100%;padding:15px;border:0;border-radius:10px;background:#6578ff;color:white;font-size:17px;font-weight:bold;margin-top:18px}
+.note{color:#bdc5df;font-size:13px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>AI ALL-IN-ONE STUDIO</h1>
+<p>Your ideas. Your videos. One studio.</p>
+</header>
+<main>
+<div class="panel">
+<h2>Create a video</h2>
+<label>Describe your video idea</label>
+<textarea id="prompt" placeholder="Write any video idea here..."></textarea>
+<label>Video duration</label>
+<select id="duration">
+<option>1 minute</option>
+<option>3 minutes</option>
+<option>5 minutes</option>
+<option>10 minutes</option>
+<option>15 minutes</option>
+</select>
+<label>Language</label>
+<select id="language">
+<option>Hindi</option>
+<option>English</option>
+<option>Spanish</option>
+<option>Other</option>
+</select>
+<label>Video type</label>
+<select id="type">
+<option>Long video</option>
+<option>YouTube Shorts</option>
+<option>Instagram Reel</option>
+<option>Educational video</option>
+<option>Story video</option>
+</select>
+<button onclick="prepare()">Prepare my video</button>
+<p id="status" class="note">Your video creation workspace is ready.</p>
+</div>
+<div class="panel">
+<h3>Creative tools</h3>
+<p>AI Voice · Images · Video Scenes</p>
+<p>Music · Subtitles · Thumbnail · Logo</p>
+<p class="note">AI generation services will be connected in the next development steps.</p>
+</div>
+</main>
+<script>
+function prepare(){
+const p=document.getElementById('prompt').value.trim();
+const s=document.getElementById('status');
+if(!p){s.textContent='Please describe your video idea first.';return;}
+s.textContent='Your request is ready. AI video generation is not connected yet.';
+}
+</script>
+</body>
+</html>
